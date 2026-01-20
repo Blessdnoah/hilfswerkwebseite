@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" title="Design ändern">
+        <span class="theme-icon">🌙</span>
+    </button>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="nav-logo">Meine Webseite</h2>
+            <div class="nav-user">
+                <span id="nav-username">Lädt...</span>
+                <button id="logout-btn" class="btn btn-logout">Abmelden</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="welcome-card">
+            <h1>Willkommen, <span id="username-display">...</span>!</h1>
+            <p id="user-type-display"></p>
+        </div>
+
+        <div class="content-grid">
+            <div class="card" id="admin-card">
+                <h3>👥 Berechtigungen</h3>
+                <p>Benutzerverwaltung für die Mitarbeiter</p>
+            </div>
+            
+            <div class="card">
+                <h3>💼 Bewerbungsportal</h3>
+                <p>Öffne das Bewerbungsportal</p>
+            </div>
+            
+            <div class="card">
+                <h3>⚙️ Kontaktportal</h3>
+                <p>Hierüber können anderen Behörden Anfragen stellen</p>
+            </div>
+            
+            <div class="card">
+                <h3>📝 Beschwerden</h3>
+                <p>Hierüber können Sie Beschwerden einsenden</p>
+            </div>
+            
+            <div class="card">
+                <h3>📌 Lager & Inventarsystem</h3>
+                <p>Fragen wir mal Chef Burner was er meint</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

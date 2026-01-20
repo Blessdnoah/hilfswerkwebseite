@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Willkommen - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" title="Design ändern">
+        <span class="theme-icon">🌙</span>
+    </button>
+    
+    <div class="container">
+        <div class="login-box">
+            <h1>Willkommen!</h1>
+            <p>Melde dich an oder nutze die Seite als Gast</p>
+            
+            <form id="login-form" class="login-form">
+                <div class="form-group">
+                    <label for="username">Benutzername</label>
+                    <input type="text" id="username" name="username" placeholder="Dein Benutzername" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Passwort</label>
+                    <input type="password" id="password" name="password" placeholder="Dein Passwort" required>
+                </div>
+                
+                <div id="error-message" class="error-message hidden"></div>
+                
+                <button type="submit" class="btn btn-primary">Anmelden</button>
+            </form>
+            
+            <div class="divider">
+                <span>oder</span>
+            </div>
+            
+            <button id="guest-btn" class="btn btn-secondary">Als Gast weitermachen</button>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

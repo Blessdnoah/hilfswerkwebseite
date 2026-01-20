@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalberechtigungen</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" title="Design ändern">
+        <span class="theme-icon">🌙</span>
+    </button>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="nav-logo">Personalberechtigungen</h2>
+            <div class="nav-user">
+                <span id="nav-username">Lädt...</span>
+                <button id="back-btn" class="btn btn-back">Zurück</button>
+                <button id="logout-btn" class="btn btn-logout">Abmelden</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="welcome-card">
+            <h1>👥 Benutzerverwaltung</h1>
+            <p>Erstelle und verwalte Benutzer-Accounts</p>
+        </div>
+
+        <div class="admin-grid">
+            <!-- Neuen User erstellen -->
+            <div class="admin-card">
+                <h2>➕ Neuen Account erstellen</h2>
+                
+                <form id="create-user-form" class="admin-form">
+                    <div class="form-group">
+                        <label for="new-username">Benutzername</label>
+                        <input type="text" id="new-username" name="username" placeholder="Benutzername eingeben" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="new-password">Passwort</label>
+                        <input type="password" id="new-password" name="password" placeholder="Passwort eingeben" required minlength="6">
+                    </div>
+                    
+                    <div id="create-error" class="error-message hidden"></div>
+                    <div id="create-success" class="success-message hidden"></div>
+                    
+                    <button type="submit" class="btn btn-primary">Account erstellen</button>
+                </form>
+            </div>
+
+            <!-- User Liste -->
+            <div class="admin-card">
+                <h2>📋 Bestehende Accounts</h2>
+                <div id="users-list" class="users-list">
+                    <!-- Wird dynamisch gefüllt -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
